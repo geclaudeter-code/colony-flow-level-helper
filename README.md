@@ -1,4 +1,4 @@
-# Colony Flow! Level-Helfer
+# Colony Flow! Level-Helper
 
 Ein Claude-Skill, der Screenshots eines Colony-Flow!-Levels ausliest, das Level simuliert und eine Tipp-Reihenfolge als Tabelle ausgibt. Der Skill ist auf Deutsch.
 
@@ -8,10 +8,10 @@ Ein Claude-Skill, der Screenshots eines Colony-Flow!-Levels ausliest, das Level 
 
 ```
 /plugin marketplace add geclaudeter-code/colony-flow-level-helper
-/plugin install colony-flow-level-helfer@geclaudeter-code-skills
+/plugin install colony-flow-level-helper@geclaudeter-code-skills
 ```
 
-**Claude-App:** Den Ordner `plugins/colony-flow-level-helfer/skills/colony-flow-level-helfer` als ZIP packen und als eigenen Skill hochladen.
+**Claude-App:** Den Ordner `plugins/colony-flow-level-helper/skills/colony-flow-level-helper` als ZIP packen und als eigenen Skill hochladen.
 
 ## Voraussetzungen
 

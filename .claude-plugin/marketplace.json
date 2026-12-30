@@ -4,8 +4,8 @@
   "owner": { "name": "geclaudeter-code" },
   "plugins": [
     {
-      "name": "colony-flow-level-helfer",
-      "source": "./plugins/colony-flow-level-helfer",
+      "name": "colony-flow-level-helper",
+      "source": "./plugins/colony-flow-level-helper",
       "description": "Rechnet Colony Flow!-Level aus Screenshots durch und schlägt eine Tipp-Reihenfolge ohne Stau vor."
     }
   ]

@@ -1,9 +1,9 @@
 ---
-name: "colony-flow-level-helfer"
+name: "colony-flow-level-helper"
 description: "Analysiert Screenshots oder Videos eines Colony Flow!-Levels (ABI Games), rechnet das Level mit einem Python-Werkzeug durch und gibt eine sichere Tipp-Reihenfolge ohne Stau aus. Immer nutzen, wenn der Nutzer Colony Flow erwähnt, einen Screenshot mit Pixelbild, Ameisenkisten und 5 Warteplätzen schickt oder dazu nach dem nächsten Zug, einer Levelnummer, einem Stau oder einem Neustart fragt, auch ohne den Spielnamen."
 ---
 
-# Colony Flow! – Level-Helfer
+# Colony Flow! – Level-Helper
 
 Arbeite die Schritte der Reihe nach ab. Rate keine Zahlen und keine Züge. Das Werkzeug `werkzeug/colony.py` zählt und rechnet. Deine Aufgabe ist: Kisten ablesen, Ergebnis prüfen, Tabelle ausgeben.
 
