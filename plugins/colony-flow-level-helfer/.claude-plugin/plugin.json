@@ -1,0 +1,7 @@
+{
+  "name": "colony-flow-level-helfer",
+  "description": "Rechnet Colony Flow!-Level aus Screenshots durch und schlägt eine Tipp-Reihenfolge ohne Stau vor.",
+  "version": "1.0.0",
+  "author": { "name": "geclaudeter-code" },
+  "license": "MIT"
+}

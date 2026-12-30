@@ -1,0 +1,12 @@
+{
+  "name": "geclaudeter-code-skills",
+  "description": "Claude-Skills von geclaudeter-code",
+  "owner": { "name": "geclaudeter-code" },
+  "plugins": [
+    {
+      "name": "colony-flow-level-helfer",
+      "source": "./plugins/colony-flow-level-helfer",
+      "description": "Rechnet Colony Flow!-Level aus Screenshots durch und schlägt eine Tipp-Reihenfolge ohne Stau vor."
+    }
+  ]
+}

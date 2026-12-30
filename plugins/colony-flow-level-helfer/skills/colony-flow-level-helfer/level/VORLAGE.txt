@@ -1,0 +1,43 @@
+// Vorlage für eine Level-Datei. Zeilen mit // werden ignoriert.
+// Eine Datei je Level. Sie beschreibt immer den START des Levels, nie den Stand mitten im Spiel.
+LEVEL 0000
+// STATUS: offen / geloest
+STATUS offen
+// RASTER schreibt das Werkzeug beim Befehl "lesen" selbst hinein. Nicht ändern.
+RASTER 173.5 430.9 20.90 18.10 1186
+// TON-Zeilen (Farbwerte) schreibt ebenfalls das Werkzeug. Nicht ändern.
+// Nur wenn es Truhen gibt. Zahl = Zähler auf der Truhe. ALLE = zählt jede Farbe (Schokoladentafel).
+// TRUHE 1 = Schwarz 178
+// TRUHE 2 = ALLE 300
+
+FARBEN
+A = Himmelblau
+B = Rot
+C = Gelb
+
+KISTEN
+// Von vorne nach hinten, getrennt durch |
+// Röhre = +     Schloss = SCHLOSS     noch unbekannt = ?
+// Baumstamm mit Scheibe und Zähler über der Spalte = STAMM Farbe Zahl   Beispiel: Sp1: STAMM Weiß 4 | ?
+// Röhre in eine andere Spalte: dieselbe Gruppe mit gleichem #Zeichen in BEIDE Spalten schreiben
+Sp1: Himmelblau 4 | Rot 2 + Gelb 2
+Sp2: SCHLOSS | #a Himmelblau 3 + Gelb 1
+Sp3: #a Himmelblau 3 + Gelb 1 | ?
+
+LOESUNG
+// Nur eintragen, wenn das Level damit wirklich gewonnen wurde. 1.2 = Spalte 1, zweite Gruppe (Spalten wie beim Start).
+
+HINWEISE
+// Höchstens 5 kurze Sätze: Was hat zum Stau geführt? Was muss vor was kommen?
+
+UNTER
+// Nur wenn bekannt ist, was unter einer Truhe liegt. Truhen-Nummer: Farben der verdeckten Felder, Zeile für Zeile. Sonst leer lassen.
+// 1: ABAA
+// 1: AGGA
+
+BILD
+// . = leer   * = ein leeres Feld beim Schlüssel   1 bis 9 = von Truhe 1 bis 9 verdeckt   ? = Farbe unklar
+AAAA
+BBCA
+.*CA
+CBBA

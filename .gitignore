@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*_kontrolle.png
+*_ansicht.png
+*_stand.txt
+.DS_Store
