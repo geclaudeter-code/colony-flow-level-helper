@@ -1,5 +1,3 @@
-![geclaudeter-code – Colony-Flow-Skill für Claude](geclaudeter-code-banner.png)
-
 # Colony Flow! Level-Helper
 
 Ein Claude-Skill, der Screenshots eines Colony-Flow!-Levels ausliest, das Level simuliert und eine Tipp-Reihenfolge als Tabelle ausgibt. Der Skill ist auf Deutsch.
